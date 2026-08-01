@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Almacenamiento - NovaTec</title>
+  <!-- Tipografía Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Archivo de estilos CSS externo -->
+   <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- BARRA SUPERIOR -->
+  <header class="top-bar">
+    <div class="container top-bar-container">
+      <div class="top-bar-left">
+        <svg class="icon icon-blue" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 2a2 2 0 00-2 2v2H3a1 1 0 00-1 1v9a1 1 0 001 1h1e1a1 1 0 001-1V7a1 1 0 00-1-1h-3V4a2 2 0 00-2-2H8zM5 16a2 2 0 100 4 2 2 0 000-4zm10 0a2 2 0 100 4 2 2 0 000-4z"/>
+        </svg>
+        <span>Envío gratis en pedidos superiores a S/ 200</span>
+      </div>
+      <div class="top-bar-right">
+        <div class="top-bar-item">
+          <svg class="icon icon-blue" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+          </svg>
+          <span>Garantía de 12 meses</span>
+        </div>
+        <div class="top-bar-item">
+          <svg class="icon icon-blue" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18.364 5.636a9 9 0 010 12.728m0 0l-2.829-2.829m2.829 2.829L21 21M15.536 8.464a5 5 0 010 7.072m0 0l-2.829-2.829m-4.243 2.829a5 5 0 010-7.072m0 0l2.829 2.829m-4.243-2.829L3 3"/>
+          </svg>
+          <span>Soporte 24/7</span>
+        </div>
+        <div class="top-bar-item clickable">
+          <svg class="icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/>
+          </svg>
+          <span>Mi cuenta</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- NAVEGACIÓN PRINCIPAL -->
+  <nav class="navbar">
+    <div class="container navbar-container">
+      <div class="brand">
+        <div class="brand-icon">
+          <svg class="icon-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" width="24" height="24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <a href="index.html" style="text-decoration: none; color: inherit;">
+            <span class="brand-name">NOVATEC</span>
+          </a>
+          <span class="brand-tagline">LAPTOPS & ACCESORIOS</span>
+        </div>
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">INICIO</a></li>
+        <li><a href="laptops.html" class="nav-link">LAPTOPS <span class="arrow-down">▼</span></a></li>
+        <li><a href="almacenamiento.html" class="nav-link active">ACCESORIOS <span class="arrow-down">▼</span></a></li>
+        <li><a href="#" class="nav-link">MARCAS</a></li>
+        <li><a href="#" class="nav-link">OFERTAS</a></li>
+        <li><a href="#" class="nav-link">SOPORTE</a></li>
+        <li><a href="#" class="nav-link">NOSOTROS</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="icon-btn">
+          <svg class="icon-nav" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+          </svg>
+        </button>
+        <div class="cart-icon">
+          <svg class="icon-nav" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/>
+          </svg>
+          <span class="cart-badge">2</span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- BANNER DE CATEGORÍA ALMACENAMIENTO -->
+  <section class="hero" style="padding: 30px 0; margin-bottom: 30px;">
+    <div class="container">
+      <span class="hero-subtitle">MÁXIMA VELOCIDAD Y CAPACIDAD</span>
+      <h1 class="hero-title" style="font-size: 32px;">Soluciones de Almacenamiento</h1>
+      <p class="hero-description" style="margin-bottom: 0;">
+        Aumenta el rendimiento de tu PC o transporta tus archivos con discos SSD M.2 NVMe, discos externos y memorias USB.
+      </p>
+    </div>
+  </section>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main class="container main-layout">
+    
+    <!-- SIDEBAR DE CATEGORÍAS -->
+    <aside class="sidebar">
+      <h2 class="sidebar-title">CATEGORÍAS</h2>
+      <ul class="category-list">
+        <li><a href="index.html" class="category-item"><span>🌐 Todos</span><span class="chevron">›</span></a></li>
+        <li><a href="laptops.html" class="category-item"><span>💻 Laptops</span><span class="chevron">›</span></a></li>
+        <li><a href="mochilas.html" class="category-item"><span>🎒 Mochilas</span><span class="chevron">›</span></a></li>
+        <li><a href="teclados.html" class="category-item"><span>⌨️ Teclados</span><span class="chevron">›</span></a></li>
+        <li><a href="mouse.html" class="category-item"><span>🖱️ Mouse</span><span class="chevron">›</span></a></li>
+        <li><a href="audifonos.html" class="category-item"><span>🎧 Audífonos</span><span class="chevron">›</span></a></li>
+        <li><a href="almacenamiento.html" class="category-item active"><span>💾 Almacenamiento</span><span class="chevron">›</span></a></li>
+        <li><a href="monitores.html" class="category-item"><span>🖥️ Monitores</span><span class="chevron">›</span></a></li>
+        <li><a href="accesorios.html" class="category-item"><span>📦 Accesorios</span><span class="chevron">›</span></a></li>
+      </ul>
+    </aside>
+
+    <!-- LISTA DE PRODUCTOS DE ALMACENAMIENTO -->
+    <section class="products-section">
+      <div class="section-header">
+        <h2 class="section-title">TODOS LOS PRODUCTOS DE ALMACENAMIENTO</h2>
+        <a href="index.html" class="see-all">‹ Volver al inicio</a>
+      </div>
+
+      <div class="products-grid">
+        <!-- Producto 1 -->
+        <article class="product-card">
+          <span class="badge">-15%</span>
+          <div class="product-img-box">
+            <img src="https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?auto=format&fit=crop&w=500&q=80" alt="Disco SSD Kingston Kingston NV2 1TB M.2 NVMe">
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Disco Sólido SSD Kingston NV2 1TB M.2 NVMe PCIe 4.0</h3>
+            <div class="rating">★★★★★ <span class="rating-count">(180)</span></div>
+            <div class="price-box">
+              <span class="current-price">S/ 269.00</span>
+              <span class="old-price">S/ 319.00</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Producto 2 -->
+        <article class="product-card">
+          <div class="product-img-box">
+            <img src="https://images.unsplash.com/photo-1531492746076-161ca9bcad58?auto=format&fit=crop&w=500&q=80" alt="Disco Duro Externo Toshiba Canvio 2TB">
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Disco Duro Externo Toshiba Canvio Basics 2TB USB 3.0</h3>
+            <div class="rating">★★★★★ <span class="rating-count">(145)</span></div>
+            <div class="price-box">
+              <span class="current-price">S/ 279.00</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Producto 3 -->
+        <article class="product-card">
+          <span class="badge">-12%</span>
+          <div class="product-img-box">
+            <img src="https://images.unsplash.com/photo-1563770660941-20978e870e26?auto=format&fit=crop&w=500&q=80" alt="SSD Portátil SanDisk Extreme 1TB">
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">SSD Portátil SanDisk Extreme 1TB USB-C Resistente</h3>
+            <div class="rating">★★★★★ <span class="rating-count">(98)</span></div>
+            <div class="price-box">
+              <span class="current-price">S/ 489.00</span>
+              <span class="old-price">S/ 559.00</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Producto 4 -->
+        <article class="product-card">
+          <div class="product-img-box">
+            <img src="https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?auto=format&fit=crop&w=500&q=80" alt="Disco Sólido SSD Samsung 980 500GB">
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Disco Sólido SSD Samsung 980 500GB M.2 NVMe</h3>
+            <div class="rating">★★★★☆ <span class="rating-count">(72)</span></div>
+            <div class="price-box">
+              <span class="current-price">S/ 219.00</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Producto 5 -->
+        <article class="product-card">
+          <span class="badge">-20%</span>
+          <div class="product-img-box">
+            <img src="https://images.unsplash.com/photo-1618410320928-25228d811631?auto=format&fit=crop&w=500&q=80" alt="Memoria USB SanDisk Ultra Dual Drive 128GB">
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Memoria USB SanDisk Ultra Dual Drive Type-C 128GB</h3>
+            <div class="rating">★★★★☆ <span class="rating-count">(130)</span></div>
+            <div class="price-box">
+              <span class="current-price">S/ 59.00</span>
+              <span class="old-price">S/ 75.00</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- BARRA INFERIOR DE GARANTÍAS -->
+  <footer class="bottom-bar">
+    <div class="container bottom-grid">
+      <div class="feature-card">
+        <div class="icon-circle">💳</div>
+        <div>
+          <h4>PAGA SEGURO</h4>
+          <p>Con tarjetas, transferencia o contra entrega</p>
+        </div>
+      </div>
+      <div class="feature-card">
+        <div class="icon-circle">✓</div>
+        <div>
+          <h4>ACCESORIOS ORIGINALES</h4>
+          <p>Todos nuestros productos son 100% originales</p>
+        </div>
+      </div>
+      <div class="feature-card">
+        <div class="icon-circle">↩</div>
+        <div>
+          <h4>DEVOLUCIONES FÁCILES</h4>
+          <p>Tienes 7 días para cambios o devoluciones</p>
+        </div>
+      </div>
+      <div class="feature-card">
+        <div class="icon-circle">★</div>
+        <div>
+          <h4>MEJORES MARCAS</h4>
+          <p>Trabajamos con las mejores marcas del mercado</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
